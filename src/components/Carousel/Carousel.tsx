@@ -5,7 +5,7 @@ interface CarouselProps {
   autoPlay?: boolean;
 }
 
-const Carousel = ({ slides, autoPlay = false }: CarouselProps) => {
+const Carousel = ({ slides  }: CarouselProps) => {
   const [currentSlide, setCurrentSlide] = useState(0);
 
   const nextSlide = () => {
